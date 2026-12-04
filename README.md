@@ -4,7 +4,7 @@ The Android button opens a download page that fetches the latest `foray.apk` Git
 
 ## Publish
 
-Push `main` to `RahulGowda26/foray-website` and enable GitHub Pages with GitHub Actions as the build source. The included workflow publishes the site on every push.
+Push `main` to `RahulGowda26/foray-web` and enable GitHub Pages with GitHub Actions as the build source. The included workflow publishes the site on every push.
 
 ## Publish or update the Android APK
 
