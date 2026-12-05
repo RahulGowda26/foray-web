@@ -19,8 +19,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Prepare site files
+        run: |
+          mkdir -p _site/assets
+          cp index.html download.html styles.css script.js site-config.js _site/
+          cp -R assets/. _site/assets/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4

@@ -1,15 +1,15 @@
 # FORAY website
 
-The Android button opens a download page that fetches the latest `foray.apk` GitHub Release asset. The APK is intentionally excluded from Git because it exceeds GitHub's 100 MB file limit.
+Responsive static landing page using the supplied wing emblem. The Android buttons open `download.html`, which redirects to the latest `foray.apk` GitHub Release asset and includes a manual download link.
 
 ## Publish
 
-Push `main` to `RahulGowda26/foray-web` and enable GitHub Pages with GitHub Actions as the build source. The included workflow publishes the site on every push.
+The GitHub Pages workflow publishes this folder when pushed to the `main` branch of `RahulGowda26/foray-web`.
 
-## Publish or update the Android APK
+## Android release updates
 
-Create a GitHub Release and attach the signed Android APK with the exact asset name `foray.apk`. For each app update, create a new release with the new APK attached using that same filename. The website download URL stays unchanged.
+Create a new GitHub Release and attach the signed Android APK with the exact asset name `foray.apk`. The website always links to the latest release, so no website edit is needed for future APK updates.
 
-## Waitlist
+## iOS update signups
 
-`site-config.js` contains the Supabase project URL and public anon key. Apply the SQL migration in `../foray-site/supabase/migrations/20261204000000_ios_launch_signups.sql` to enable signup inserts. Public reads are disabled by the migration policy.
+The iOS modal inserts addresses into `public.ios_launch_signups` in the FORAY Supabase project. Apply `supabase/migrations/20261205000000_ios_launch_signups.sql` in the Supabase SQL Editor before expecting signups to save. The table allows anonymous inserts only; it does not allow public reads or updates. Supabase URL and public anon key are in `site-config.js`; never use a service-role key in the browser.
