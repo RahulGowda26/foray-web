@@ -1,15 +1,11 @@
 # FORAY website
 
-Responsive static landing page using the supplied wing emblem. The Android buttons open `download.html`, which redirects to the latest `foray.apk` GitHub Release asset and includes a manual download link.
-
-## Publish
-
-The GitHub Pages workflow publishes this folder when pushed to the `main` branch of `RahulGowda26/foray-web`.
+Static multi-page site for the FORAY launch. It is published to GitHub Pages and the connected Vercel project from the `main` branch of `RahulGowda26/foray-web`.
 
 ## Android release updates
 
-Create a new GitHub Release and attach the signed Android APK with the exact asset name `foray.apk`. The website always links to the latest release, so no website edit is needed for future APK updates.
+The Android page reads `androidReleaseUrl`, version, and size from `site-config.js`. To publish a new Android build, attach the signed APK to a new GitHub Release using the asset name `foray.apk`, then update the version and size fields in `site-config.js`. Keep the release URL on `/releases/latest/download/foray.apk` so the page follows the newest release.
 
-## iOS update signups
+## iOS launch signups
 
-The iOS modal inserts addresses into `public.ios_launch_signups` in the FORAY Supabase project. Apply `supabase/migrations/20261205000000_ios_launch_signups.sql` in the Supabase SQL Editor before expecting signups to save. The table allows anonymous inserts only; it does not allow public reads or updates. Supabase URL and public anon key are in `site-config.js`; never use a service-role key in the browser.
+The iOS page inserts email addresses into `public.ios_launch_signups` in the FORAY Supabase project. The table permits anonymous inserts and denies public reads. `site-config.js` contains only the Supabase URL and public anon key; never add a service-role key there. The table setup is recorded in `supabase/migrations/20261205000000_ios_launch_signups.sql`.

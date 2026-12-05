@@ -3,152 +3,393 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10110f">
-  <meta name="description" content="FORAY helps you discover people, activities and communities around the interests you enjoy. Find your circle. Make a plan. Get out there.">
-  <title>FORAY — Find your people. Get out there.</title>
+  <meta name="theme-color" content="#f6f2ea">
+  <meta name="description" content="FORAY brings together people, shared interests, activities, communities, connections, and personal activity tracking so real-world plans actually happen.">
+  <meta property="og:title" content="FORAY — You have interests. Find the people who show up.">
+  <meta property="og:description" content="Discover activities, meet people who share your interests, join communities, and keep a personal record of your experiences.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/foray-wing-emblem.png">
+  <title>FORAY — You have interests. Find the people who show up.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="FORAY home">
-      <img class="brand-logo" src="assets/foray-wing-emblem.png" alt="">
-      <span>FORAY<span class="brand-dot">.</span></span>
-    </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#why">Why FORAY</a><a href="#features">What you can do</a><a href="#how">How it works</a><a href="#safety">Your space</a><a href="#join">Get the app</a>
-    </nav>
-    <a class="header-cta" href="#join">Get the app <span>↗</span></a>
+  <header class="site-header" id="site-header">
+    <div class="header-bar">
+      <a class="brand" href="#top" aria-label="FORAY home">
+        <span class="brand-mark">
+          <img src="assets/foray-wing-emblem.png" alt="FORAY">
+          <span class="brand-mark-fallback" aria-hidden="true">F</span>
+        </span>
+        <span>FORAY</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#story">The Story</a>
+        <a href="#whats-happening">A Weekend</a>
+        <a href="#features">Inside FORAY</a>
+        <a href="#interests">Interests</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="nav-cta" href="#get-the-app">Get the App →</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-backdrop"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span> LIFE HAPPENS OUT THERE</p>
-        <h1>Find your people.<br><em>Get out there.</em></h1>
-        <p class="hero-lead">A little less scrolling. A lot more doing.</p>
-        <p class="hero-copy">FORAY helps you discover people, activities and communities around the things you enjoy — so shared interests can turn into real plans.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#join">Get the app <span>↗</span></a>
-          <a class="button button-quiet" href="#features">Explore the app <span>↓</span></a>
-        </div>
-        <div class="interest-row" aria-label="Example interests">
-          <span>SPORTS</span><i></i><span>FITNESS</span><i></i><span>OUTDOORS</span><i></i><span>CREATIVE HOBBIES</span>
-        </div>
-      </div>
-      <div class="hero-side-note"><span>01</span><b>YOUR INTERESTS<br>ARE THE START.</b></div>
-      <div class="hero-bottom"><span>REAL PEOPLE · SHARED INTERESTS · REAL-WORLD PLANS</span><span>SCROLL TO EXPLORE ↓</span></div>
-    </section>
+  <main id="top">
+    <!-- CHAPTER 0: THE HOOK -->
+    <section class="hero" aria-label="FORAY">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><i></i> Life is better when you experience it together</div>
+          <h1 class="hero-title">
+            You have <span class="hero-title-pill">interests.</span><br>
+            Find the people who <span class="hero-title-cobalt">show up.</span>
+          </h1>
+          <p class="hero-sub">A sunrise trail, a pickup game, an afternoon around a table — FORAY turns what you already love doing into real-world plans, communities, and a personal record of the life you live offline.</p>
 
-    <section class="intro section-wrap" id="why">
-      <div class="section-kicker"><span>01</span><i></i> A DIFFERENT KIND OF SOCIAL APP</div>
-      <div class="intro-grid">
-        <h2>Not just people<br>to follow. People<br><em>to do life with.</em></h2>
-        <div class="intro-text"><p>Sometimes you want to play a game, go for a run, explore a new place or try something you have never done before. Finding the right people can be the hardest part.</p><p>FORAY brings your interests into one place. Discover people with similar hobbies, find activities to join, create your own plans and connect through communities.</p><a class="under-link" href="#how">Here’s how it comes together <span>↗</span></a></div>
-      </div>
-      <div class="photo-strip">
-        <article class="photo-tile tile-one"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85" alt="Friends spending time together outdoors"><div><small>01 / PEOPLE</small><h3>Meet through<br>what you love.</h3></div></article>
-        <article class="photo-tile tile-two"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1000&q=85" alt="Basketball court ready for a game" loading="lazy"><div><small>02 / ACTIVITIES</small><h3>Make a plan.<br>Show up.</h3></div></article>
-        <article class="photo-tile tile-three"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1000&q=85" alt="Friends sharing a meal" loading="lazy"><div><small>03 / COMMUNITIES</small><h3>Find your<br>kind of circle.</h3></div></article>
-      </div>
-    </section>
-
-    <section class="feature-section" id="features">
-      <div class="section-wrap">
-        <div class="section-kicker"><span>02</span><i></i> WHAT YOU CAN DO WITH FORAY</div>
-        <div class="feature-heading"><h2>Your interests.<br><em>Your next move.</em></h2><p>FORAY is built around discovering, participating and staying connected — not endlessly consuming a feed.</p></div>
-        <div class="feature-layout">
-          <div class="feature-tabs" role="tablist" aria-label="FORAY features">
-            <button class="feature-tab active" role="tab" aria-selected="true" data-feature="people"><span>01</span><b>Discover people</b><i>↗</i></button>
-            <button class="feature-tab" role="tab" aria-selected="false" data-feature="activities"><span>02</span><b>Find & create activities</b><i>↗</i></button>
-            <button class="feature-tab" role="tab" aria-selected="false" data-feature="communities"><span>03</span><b>Join communities</b><i>↗</i></button>
-            <button class="feature-tab" role="tab" aria-selected="false" data-feature="tracking"><span>04</span><b>Track your activities</b><i>↗</i></button>
-            <button class="feature-tab" role="tab" aria-selected="false" data-feature="connect"><span>05</span><b>Stay connected</b><i>↗</i></button>
+          <div class="hero-actions" style="margin-bottom:0;">
+            <a class="btn btn-cobalt" href="#get-the-app">Get the App →</a>
+            <a class="btn btn-outline" href="#story">Read the story</a>
           </div>
-          <div class="feature-detail" id="feature-detail" role="tabpanel" aria-live="polite">
-            <div class="feature-visual visual-people"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=85" alt="A group of friends outdoors"><span class="visual-tag">FIND YOUR CIRCLE</span></div>
-            <div class="feature-description"><span class="detail-number">01 / DISCOVER</span><h3>People who share your interests.</h3><p>Explore people through the hobbies and interests that bring you together. Start with a shared interest and take the first step towards a connection.</p></div>
+        </div>
+
+        <div class="hero-sculpture" aria-label="Real-world experiences on FORAY">
+          <div class="orbit-stamp" aria-hidden="true">
+            <span class="orbit-stamp-text">OUT<br>THERE</span>
+          </div>
+
+          <figure class="shape-arch-main" style="margin:0">
+            <img src="assets/photos/trail.jpg" alt="Sunlit alpine ridge trail framed by mountain peaks">
+          </figure>
+
+          <div class="hero-side-stack">
+            <figure class="shape-circle-frame" style="margin:0">
+              <img src="assets/photos/community.jpg" alt="Friends laughing and sharing food around an outdoor table">
+            </figure>
+            <figure class="shape-petal-frame" style="margin:0">
+              <img src="assets/photos/sports.jpg" style="object-position: 28% 35%;" alt="Basketball dropping cleanly through a hoop">
+            </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="app-preview section-wrap">
-      <div class="section-kicker"><span>03</span><i></i> THE FORAY EXPERIENCE</div>
-      <div class="preview-heading"><h2>Made to move<br><em>with your day.</em></h2><p>From finding something to do, to getting out and doing it — the app brings the pieces together.</p></div>
-      <div class="preview-grid">
-        <article class="preview-card preview-dark">
-          <div class="preview-label"><span>01 / DISCOVER</span><span>FIND SOMETHING NEW ↗</span></div>
-          <div class="mock-screen discover-mock"><div class="mock-status"><b>FORAY</b><span>9:41</span></div><div class="mock-title">Find your next<br><em>thing to do.</em></div><div class="mock-search">⌕ &nbsp; Search activities</div><div class="mock-photo"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=80" alt="Basketball activity preview" loading="lazy"><span>SPORTS · OPEN ACTIVITY</span></div><div class="mock-bottom"><i></i><i></i><i></i><i></i></div></div>
-          <div class="preview-caption"><h3>Discover activities.</h3><p>Browse activities and find something that fits your interests.</p></div>
-        </article>
-        <article class="preview-card preview-cream">
-          <div class="preview-label"><span>02 / COMMUNITIES</span><span>FIND YOUR PEOPLE ↗</span></div>
-          <div class="mock-screen community-mock"><div class="mock-status"><b>FORAY</b><span>9:41</span></div><div class="community-title">Your communities</div><p class="community-sub">Shared interests bring people together.</p><div class="community-item"><span class="community-icon">↗</span><div><b>Weekend Runners</b><small>Running · Community</small></div><i>›</i></div><div class="community-item"><span class="community-icon icon-warm">◎</span><div><b>Creative Circle</b><small>Photography · Community</small></div><i>›</i></div><div class="community-item"><span class="community-icon icon-blue">⌁</span><div><b>Play Together</b><small>Sports · Community</small></div><i>›</i></div><div class="mock-bottom"><i></i><i></i><i></i><i></i></div></div>
-          <div class="preview-caption"><h3>Stay part of a circle.</h3><p>Join communities around the interests you want to explore.</p></div>
-        </article>
-        <article class="preview-card preview-dark">
-          <div class="preview-label"><span>03 / TRACK</span><span>KEEP YOUR MOMENTUM ↗</span></div>
-          <div class="mock-screen track-mock"><div class="mock-status"><b>FORAY</b><span>9:41</span></div><div class="track-top">YOUR ACTIVITY</div><div class="track-name">Outdoor run</div><div class="track-map"><div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-route"></div><span class="map-pin">●</span></div><div class="track-stats"><div><small>DURATION</small><b>00:32:18</b></div><div><small>DISTANCE</small><b>—</b></div></div><div class="track-action">TRACK ACTIVITY</div></div>
-          <div class="preview-caption"><h3>Track your own progress.</h3><p>Use activity tracking or log a session to keep a record of what you do.</p></div>
-        </article>
+    <!-- KINETIC STORY RIBBON -->
+    <div class="ribbon-wrap" aria-hidden="true">
+      <div class="ribbon-band">
+        <div class="ribbon-track">
+          <span class="ribbon-item">01 The Spark <span class="ribbon-star">✦</span></span>
+          <span class="ribbon-item">02 The Plan <span class="ribbon-star">✦</span></span>
+          <span class="ribbon-item">03 The Circle <span class="ribbon-star">✦</span></span>
+          <span class="ribbon-item">04 The Record <span class="ribbon-star">✦</span></span>
+          <span class="ribbon-item">01 The Spark <span class="ribbon-star">✦</span></span>
+          <span class="ribbon-item">02 The Plan <span class="ribbon-star">✦</span></span>
+          <span class="ribbon-item">03 The Circle <span class="ribbon-star">✦</span></span>
+          <span class="ribbon-item">04 The Record <span class="ribbon-star">✦</span></span>
+        </div>
       </div>
-      <p class="preview-disclaimer">Illustrative interface previews, not screenshots of the current app build. The live app interface may differ.</p>
-    </section>
+    </div>
 
-    <section class="how-section" id="how">
-      <div class="how-image"><img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=1400&q=85" alt="Friends enjoying time together" loading="lazy"><span>GOOD PLANS<br>START WITH A HELLO.</span></div>
-      <div class="how-content">
-        <div class="section-kicker"><span>04</span><i></i> HOW FORAY WORKS</div>
-        <h2>From an interest<br>to <em>an experience.</em></h2>
-        <div class="steps">
-          <article><span>01</span><div><h3>Set up your profile.</h3><p>Add the interests and hobbies that say a little about you.</p></div></article>
-          <article><span>02</span><div><h3>Explore what’s out there.</h3><p>Discover people, activities and communities that match what you enjoy.</p></div></article>
-          <article><span>03</span><div><h3>Make a connection.</h3><p>Connect with people, join an activity or create a plan of your own.</p></div></article>
-          <article><span>04</span><div><h3>Keep doing what you love.</h3><p>Stay in touch, return to your communities and track or log your activities.</p></div></article>
+    <!-- CHAPTER 1: THE TENSION (WHY FORAY EXISTS) -->
+    <section class="section" id="story" style="padding-bottom: 48px;">
+      <div class="wrap">
+        <div class="split-header reveal">
+          <div>
+            <div class="eyebrow"><i></i> Chapter 01 · The Friction</div>
+            <h2 class="heading">Saturday arrives. Everyone wants to go. Nobody makes it out.</h2>
+          </div>
+          <p class="lead">The problem is rarely a lack of curiosity. It is how scattered everything feels between wanting to do something and actually stepping outside with people who care about it too.</p>
+        </div>
+
+        <div class="contrast-grid">
+          <article class="contrast-panel problem-panel reveal">
+            <div class="eyebrow"><i></i> The Old Way</div>
+            <h3>Good intentions trapped in a screen</h3>
+            <p>Finding people, organising plans, and remembering what you did are split across apps that were never built for showing up together.</p>
+            <ul class="contrast-list">
+              <li><strong>Broadcast feeds</strong>Built for watching other people’s highlights, not meeting someone for a Sunday trail.</li>
+              <li><strong>Buried group chats</strong>Simple plans dissolve into endless threads, dropped links, and “maybe next week.”</li>
+              <li><strong>Disconnected tools</strong>Discovery, planning, messaging, and activity logs live in four different places.</li>
+            </ul>
+          </article>
+
+          <article class="contrast-panel difference-panel reveal">
+            <div class="eyebrow eyebrow-dark"><i></i> The FORAY Way</div>
+            <h3>One home for your real-world life</h3>
+            <p>FORAY is not a dating app, not a noisy social feed, not exclusively a fitness tracker, and not an event-ticketing marketplace.</p>
+            <ul class="contrast-list">
+              <li><strong>Shared interests come first</strong>Your hobbies, sports, and curiosity do the introducing naturally.</li>
+              <li><strong>Plans that actually happen</strong>Join open activities around you or host your own and bring your circle together.</li>
+              <li><strong>Memories you keep</strong>Track sessions live or log them afterwards so every experience stays with you.</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="safety-section section-wrap" id="safety">
-      <div class="section-kicker"><span>05</span><i></i> CONNECTION WITH CARE</div>
-      <div class="safety-grid"><div><h2>A better way<br>to find <em>your people.</em></h2><p>Meeting new people should feel positive and considered. FORAY is being built with privacy and age-appropriate safeguards as part of the experience.</p></div><div class="safety-points"><article><span>01</span><div><b>Privacy matters.</b><p>Profile and connection experiences are designed with privacy controls in mind.</p></div></article><article><span>02</span><div><b>Age-appropriate by design.</b><p>Safety boundaries are part of how the app handles younger users and interactions.</p></div></article><article><span>03</span><div><b>Real-world connection is the point.</b><p>FORAY is about shared interests and activities — not dating or an endless content feed.</p></div></article></div></div>
+    <!-- CHAPTER 2: A WEEKEND ON FORAY — 3 SCULPTURAL PHOTO CHAPTERS -->
+    <section class="section" id="whats-happening">
+      <div class="wrap">
+        <div class="split-header reveal">
+          <div>
+            <div class="eyebrow"><i></i> Chapter 02 · A Weekend Unfolds</div>
+            <h2 class="heading">From a quiet interest to a weekend worth remembering</h2>
+          </div>
+          <p class="lead">Step into a morning hike already on the calendar, host a hands-on session of your own by afternoon, and save the memory before the sun goes down.</p>
+        </div>
+
+        <div class="trio-shapes">
+          <article class="trio-card reveal">
+            <div class="trio-photo form-arch">
+              <span class="trio-badge">Sat · 7:00 AM</span>
+              <img src="assets/photos/hiking.jpg" style="object-position: 68% center;" alt="Two hikers heading up a mountain trail toward alpine peaks" loading="lazy">
+            </div>
+            <div class="trio-body">
+              <h3>Join what’s already moving</h3>
+              <p>Spot an open morning hike, a group run, or a pickup game started by people who share your pace and interests.</p>
+            </div>
+          </article>
+
+          <article class="trio-card offset-mid reveal">
+            <div class="trio-photo form-petal">
+              <span class="trio-badge">Sat · 4:00 PM</span>
+              <img src="assets/photos/arts.jpg?v=2" alt="Hands shaping wet clay on a pottery wheel in natural light" loading="lazy">
+            </div>
+            <div class="trio-body">
+              <h3>Host your own table</h3>
+              <p>Want to throw clay, sketch, jam, or grab coffee with fellow enthusiasts? Create an activity and invite people in.</p>
+            </div>
+          </article>
+
+          <article class="trio-card reveal">
+            <div class="trio-photo form-capsule">
+              <span class="trio-badge">Sun · 6:30 PM</span>
+              <img src="assets/photos/running.jpg?v=4" style="object-position: center 22%;" alt="Runner checking a sports smartwatch mid-run on a sunlit park trail" loading="lazy">
+            </div>
+            <div class="trio-body">
+              <h3>Keep the record</h3>
+              <p>Track live while you are out moving or log a completed session later to build a personal archive of your experiences.</p>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="faq-section section-wrap">
-      <div class="section-kicker"><span>06</span><i></i> A FEW THINGS YOU MIGHT WONDER</div>
-      <div class="faq-grid"><h2>Good to<br><em>know.</em></h2><div class="faq-list">
-        <details><summary>What exactly is FORAY?<span>+</span></summary><p>FORAY is a social activity and community app. It helps you discover people through shared interests, find or create activities, join communities and stay connected.</p></details>
-        <details><summary>Is FORAY a dating app?<span>+</span></summary><p>No. FORAY is centred on hobbies, activities, communities and real-world social connection.</p></details>
-        <details><summary>Can I create my own activity?<span>+</span></summary><p>Yes. The app includes activity creation, so you can put together a plan and invite others to take part.</p></details>
-        <details><summary>Can I use FORAY to track activities?<span>+</span></summary><p>Yes. FORAY includes live activity tracking and the ability to log an activity, so you can keep a record of your sessions.</p></details>
-        <details><summary>Is the app available to everyone yet?<span>+</span></summary><p>FORAY is available for Android now. The iOS version is launching shortly; use the iOS update form to hear when it is ready.</p></details>
-      </div></div>
+    <!-- CHAPTER 3: INSIDE FORAY — MORPHING 6-FEATURE SHOWCASE -->
+    <section class="cobalt-slab" id="features">
+      <div class="wrap">
+        <div class="split-header reveal">
+          <div>
+            <div class="eyebrow eyebrow-dark"><i></i> Chapter 03 · Inside FORAY</div>
+            <h2 class="heading">Everything connected, nothing in the way</h2>
+          </div>
+          <p class="lead">Tap through the six parts of FORAY — each one designed to move you smoothly from discovering an interest to living it with your circle.</p>
+        </div>
+
+        <div class="deck-layout reveal">
+          <div class="deck-tabs" role="tablist" aria-label="FORAY core features">
+            <button class="deck-tab active" type="button" role="tab" aria-selected="true" data-feature="discover">
+              <span class="deck-tab-num">01</span>
+              <span class="deck-tab-title">Discover</span>
+              <span class="deck-tab-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="deck-tab" type="button" role="tab" aria-selected="false" data-feature="activities">
+              <span class="deck-tab-num">02</span>
+              <span class="deck-tab-title">Activities</span>
+              <span class="deck-tab-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="deck-tab" type="button" role="tab" aria-selected="false" data-feature="communities">
+              <span class="deck-tab-num">03</span>
+              <span class="deck-tab-title">Communities</span>
+              <span class="deck-tab-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="deck-tab" type="button" role="tab" aria-selected="false" data-feature="connect">
+              <span class="deck-tab-num">04</span>
+              <span class="deck-tab-title">Connect</span>
+              <span class="deck-tab-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="deck-tab" type="button" role="tab" aria-selected="false" data-feature="track">
+              <span class="deck-tab-num">05</span>
+              <span class="deck-tab-title">Track</span>
+              <span class="deck-tab-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="deck-tab" type="button" role="tab" aria-selected="false" data-feature="profiles">
+              <span class="deck-tab-num">06</span>
+              <span class="deck-tab-title">Profiles</span>
+              <span class="deck-tab-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <div class="deck-stage" id="deck-stage" role="tabpanel" aria-live="polite">
+            <div class="deck-stage-img" id="deck-stage-img" data-shape="arch">
+              <img id="deck-img" src="assets/photos/hero.jpg" alt="Friends sitting arm-in-arm overlooking the water at golden hour">
+            </div>
+            <div class="deck-stage-body">
+              <span class="deck-tag" id="deck-tag">01 / Discover</span>
+              <h3 id="deck-title">Meet through what you already love doing.</h3>
+              <p id="deck-copy">Browse people, activities, and communities through the hobbies and interests you enjoy — so every introduction starts with real common ground.</p>
+              <div class="deck-stage-pills" id="deck-pills">
+                <span>Shared hobbies</span>
+                <span>People discovery</span>
+                <span>Zero awkward intros</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progressive real-screenshots strip: auto-appears once genuine PNGs are placed in assets/screenshots/ -->
+        <div class="screenshots-strip" id="screenshots-strip">
+          <div class="eyebrow eyebrow-dark"><i></i> Inside the App</div>
+          <div class="screenshots-grid">
+            <figure style="margin:0"><div class="phone-shell"><img data-real-screen src="assets/screenshots/home.png" alt="FORAY Home screen"></div><figcaption class="phone-label">Home</figcaption></figure>
+            <figure style="margin:0"><div class="phone-shell"><img data-real-screen src="assets/screenshots/discover.png" alt="FORAY Discover screen"></div><figcaption class="phone-label">Discover</figcaption></figure>
+            <figure style="margin:0"><div class="phone-shell"><img data-real-screen src="assets/screenshots/activity-details.png" alt="FORAY Activity details screen"></div><figcaption class="phone-label">Activity details</figcaption></figure>
+            <figure style="margin:0"><div class="phone-shell"><img data-real-screen src="assets/screenshots/communities.png" alt="FORAY Communities screen"></div><figcaption class="phone-label">Communities</figcaption></figure>
+            <figure style="margin:0"><div class="phone-shell"><img data-real-screen src="assets/screenshots/track-activity.png" alt="FORAY Track Activity screen"></div><figcaption class="phone-label">Track Activity</figcaption></figure>
+            <figure style="margin:0"><div class="phone-shell"><img data-real-screen src="assets/screenshots/profile.png" alt="FORAY Profile screen"></div><figcaption class="phone-label">Profile</figcaption></figure>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- CHAPTER 4: YOUR WORLD — CURATED 6-SHAPE INTERESTS MOSAIC -->
+    <section class="section" id="interests">
+      <div class="wrap">
+        <div class="split-header reveal">
+          <div>
+            <div class="eyebrow"><i></i> Chapter 04 · Your World</div>
+            <h2 class="heading">Whatever pulls you outside, it belongs here</h2>
+          </div>
+          <p class="lead">Add the pursuits you already spend your weekends on — or the ones you have been waiting to try — and find the people who share them.</p>
+        </div>
 
-    <section class="join-section" id="join">
-      <div class="join-bg"></div><div class="join-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT PLAN STARTS HERE</p>
-        <h2>Make room for<br><em>more life.</em></h2>
-        <p>Download FORAY for Android today. iOS is launching shortly — sign up for an email when it’s ready.</p>
-        <div class="join-platform-actions"><a class="button button-primary" href="download.html">Download for Android <span>↗</span></a><button class="button button-quiet ios-open" type="button">Notify me about iOS <span>↗</span></button></div>
+        <div class="interests-mosaic">
+          <article class="interest-card shape-arch reveal">
+            <img src="assets/photos/sports.jpg" style="object-position: 28% 35%;" alt="Basketball dropping cleanly through a hoop" loading="lazy">
+            <div class="interest-card-body"><h3>Sports</h3><p>Basketball, badminton, tennis, football, cricket, and pickup games.</p></div>
+          </article>
+          <article class="interest-card shape-petal reveal">
+            <img src="assets/photos/trail.jpg" alt="Sunlit mountain hiking trail" loading="lazy">
+            <div class="interest-card-body"><h3>Outdoors &amp; Trails</h3><p>Morning hikes, scenic ridges, camping, and exploring new terrain.</p></div>
+          </article>
+          <article class="interest-card shape-chamfer reveal">
+            <img src="assets/photos/arts.jpg?v=2" alt="Hands shaping wet clay on a pottery wheel" loading="lazy">
+            <div class="interest-card-body"><h3>Arts &amp; Craft</h3><p>Pottery, sketching, painting, calligraphy, and hands-on sessions.</p></div>
+          </article>
+          <article class="interest-card shape-pebble reveal">
+            <img src="assets/photos/music.jpg" alt="Electric guitar resting on a studio amplifier" loading="lazy">
+            <div class="interest-card-body"><h3>Music</h3><p>Jam sessions, playing instruments, listening nights, and live sets.</p></div>
+          </article>
+          <article class="interest-card shape-arch reveal">
+            <img src="assets/photos/running.jpg?v=4" style="object-position: center 22%;" alt="Runner checking a sports smartwatch mid-run on a sunlit park trail" loading="lazy">
+            <div class="interest-card-body"><h3>Running &amp; Fitness</h3><p>Dawn runs, cycling clubs, strength sessions, and outdoor training.</p></div>
+          </article>
+          <article class="interest-card shape-petal reveal">
+            <img src="assets/photos/friends.jpg?v=2" alt="Friends laughing together over coffee at a cafe" loading="lazy">
+            <div class="interest-card-body"><h3>Food &amp; Social</h3><p>Supper clubs, coffee mornings, board games, and real conversations.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 5: THE INVITATION (FINAL CTA) -->
+    <section class="cta-section" id="get-the-app">
+      <div class="wrap">
+        <div class="cta-sculpture reveal">
+          <div class="cta-top-grid">
+            <div>
+              <div class="eyebrow eyebrow-dark"><i></i> Chapter 05 · Step Outside</div>
+              <h2 class="heading">Your next favourite afternoon is waiting</h2>
+              <p>Download FORAY for Android or leave your email to hear the moment the iPhone release is ready.</p>
+            </div>
+            <div class="cta-cameo">
+              <img src="assets/photos/hero.jpg" alt="Friends sitting arm-in-arm overlooking the water at golden hour" loading="lazy">
+            </div>
+          </div>
+
+          <div class="platform-grid">
+            <div class="platform-box">
+              <div>
+                <span class="platform-label">Android</span>
+                <h3>FORAY for Android</h3>
+                <p>Open our dedicated Android page for the verified signed release status, installation guide, and support.</p>
+              </div>
+              <div>
+                <a class="btn btn-paper" href="download.html">Go to Android Download →</a>
+              </div>
+            </div>
+
+            <div class="platform-box">
+              <div>
+                <span class="platform-label">iOS — Coming soon</span>
+                <h3>Coming soon to iPhone</h3>
+                <p>Leave your email on the iOS page and we will let you know as soon as FORAY launches on iOS.</p>
+              </div>
+              <div>
+                <a class="btn btn-outline-light" href="ios.html">Notify Me for iOS →</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <div class="ios-modal" id="ios-modal" aria-hidden="true"><div class="ios-dialog" role="dialog" aria-modal="true" aria-labelledby="ios-title"><button class="ios-close" type="button" aria-label="Close">×</button><p class="eyebrow"><span class="eyebrow-line"></span> COMING SOON</p><h2 id="ios-title">FORAY for iOS<br><em>launching shortly.</em></h2><p>Leave your email and we’ll let you know when the iOS app is available.</p><form id="ios-signup"><label class="sr-only" for="ios-email">Email address</label><input id="ios-email" name="email" type="email" autocomplete="email" placeholder="Enter your email address" required><button type="submit">Notify me <span>↗</span></button></form><p class="ios-form-note" id="ios-form-note" role="status"></p></div></div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="#top">
+            <span class="brand-mark">
+              <img src="assets/foray-wing-emblem.png" alt="FORAY">
+              <span class="brand-mark-fallback" aria-hidden="true">F</span>
+            </span>
+            <span>FORAY</span>
+          </a>
+          <p class="footer-philosophy">Life is better when you experience it together.</p>
+        </div>
 
-  <footer class="footer">
-    <a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/foray-wing-emblem.png" alt=""><span>FORAY<span class="brand-dot">.</span></span></a>
-    <p>Find your people. Get out there.</p>
-    <div class="footer-links"><a href="#why">Why FORAY</a><a href="#features">Features</a><a href="#safety">Privacy & safety</a><a href="mailto:hello@foray.app">Contact</a></div>
-    <small>© <span id="year"></span> FORAY. All rights reserved.</small>
+        <div class="footer-col">
+          <h4>FORAY</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#story">The Story</a></li>
+            <li><a href="#whats-happening">A Weekend</a></li>
+            <li><a href="#features">Inside FORAY</a></li>
+            <li><a href="mailto:hello@foray.app">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get the App</h4>
+          <ul>
+            <li><a href="download.html">Android Download</a></li>
+            <li><a href="ios.html">iOS Coming Soon</a></li>
+            <li><a href="mailto:hello@foray.app">hello@foray.app</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> FORAY. All rights reserved.</span>
+        <div class="footer-legal">
+          <span>Privacy (available in-app)</span>
+          <span>Terms (available in-app)</span>
+          <span>Social links coming soon</span>
+        </div>
+      </div>
+    </div>
   </footer>
+
   <script src="site-config.js"></script>
   <script src="script.js"></script>
 </body>

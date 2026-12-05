@@ -1,10 +1,96 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10110f"><meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="1;url=https://github.com/RahulGowda26/foray-web/releases/latest/download/foray.apk">
-<title>Download FORAY for Android</title><link rel="stylesheet" href="styles.css">
-<style>body{min-height:100vh;background:#10110f;color:#f4f1e9;display:grid;place-items:center;padding:22px}.download-card{width:min(520px,100%);padding:42px;background:#171a16;border:1px solid rgba(216,189,145,.35);text-align:center}.download-card .brand{justify-content:center}.download-card h1{font:600 clamp(35px,8vw,52px)/1.05 Manrope,sans-serif;letter-spacing:-.055em;margin:36px 0 14px}.download-card p{font-size:14px;line-height:1.8;color:#bfc0b7}.download-card .download-link{margin-top:15px}.download-card .hint{font-size:11px;color:#95968b;margin-top:19px}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2ea">
+  <meta name="description" content="Download the official signed Android release of FORAY.">
+  <link rel="icon" type="image/png" href="assets/foray-wing-emblem.png">
+  <title>FORAY for Android — Download</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body><main class="download-card"><a class="brand" href="index.html"><img class="brand-logo" src="assets/foray-wing-emblem.png" alt=""><span>FORAY<span class="brand-dot">.</span></span></a><p class="eyebrow" style="justify-content:center;margin:38px 0 0">ANDROID APP</p><h1>Your download is starting.</h1><p>FORAY for Android is ready. Your browser is opening the latest installer.</p><a class="button button-primary download-link" href="https://github.com/RahulGowda26/foray-web/releases/latest/download/foray.apk">Tap here if download doesn’t start <span>↓</span></a><p class="hint">The file name is foray.apk. Once it downloads, open it on your Android phone to install.</p></main></body>
+<body>
+  <header class="site-header solid" id="site-header">
+    <div class="header-bar">
+      <a class="brand" href="index.html" aria-label="FORAY home">
+        <span class="brand-mark">
+          <img src="assets/foray-wing-emblem.png" alt="FORAY">
+          <span class="brand-mark-fallback" aria-hidden="true">F</span>
+        </span>
+        <span>FORAY</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html#whats-happening">Activities</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#interests">Interests</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="nav-cta" href="ios.html">iOS Updates →</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="subpage-hero">
+      <div class="subpage-grid">
+        <div>
+          <div class="eyebrow"><i></i> Android Release</div>
+          <h1 class="subpage-title">FORAY for Android.</h1>
+          <p class="subpage-lead" id="android-download-status">Checking release availability…</p>
+
+          <div class="meta-table">
+            <div class="meta-row"><span>Platform</span><span>Android</span></div>
+            <div class="meta-row"><span>Version</span><span id="android-version">To be announced</span></div>
+            <div class="meta-row"><span>Package size</span><span id="android-size">Verified on release</span></div>
+            <div class="meta-row"><span>Support</span><span><a href="mailto:hello@foray.app">hello@foray.app</a></span></div>
+          </div>
+
+          <div class="hero-actions" style="margin-bottom:0;">
+            <a class="btn btn-cobalt" id="android-download-btn" href="#">Download being prepared</a>
+            <a class="btn btn-outline" href="ios.html">Using an iPhone?</a>
+          </div>
+
+          <a class="back-link" href="index.html">← Back to FORAY</a>
+        </div>
+
+        <aside class="subpage-panel">
+          <h2>How to install</h2>
+          <ol class="install-list">
+            <li><span>01</span><div>Download the signed Android release directly to your phone once available.</div></li>
+            <li><span>02</span><div>Open the downloaded file from your browser notifications or Files app.</div></li>
+            <li><span>03</span><div>If Android prompts you, allow installation from your browser in Settings.</div></li>
+            <li><span>04</span><div>Open FORAY, add your interests, and start discovering people and activities around you.</div></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© <span id="year"></span> FORAY. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="index.html">Home</a>
+          <a href="ios.html">iOS Coming Soon</a>
+          <a href="about.html">About</a>
+          <a href="mailto:hello@foray.app">hello@foray.app</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
 </html>

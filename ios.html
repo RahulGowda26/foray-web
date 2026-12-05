@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2ea">
+  <meta name="description" content="FORAY for iPhone is coming soon. Leave your email to hear when the iOS app launches.">
+  <link rel="icon" type="image/png" href="assets/foray-wing-emblem.png">
+  <title>FORAY for iOS — Coming Soon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header solid" id="site-header">
+    <div class="header-bar">
+      <a class="brand" href="index.html" aria-label="FORAY home">
+        <span class="brand-mark">
+          <img src="assets/foray-wing-emblem.png" alt="FORAY">
+          <span class="brand-mark-fallback" aria-hidden="true">F</span>
+        </span>
+        <span>FORAY</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html#whats-happening">Activities</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#interests">Interests</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="nav-cta" href="download.html">Android →</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="subpage-hero">
+      <div class="subpage-grid">
+        <div>
+          <div class="eyebrow"><i></i> iOS — Coming Soon</div>
+          <h1 class="subpage-title">FORAY for iPhone is on the way.</h1>
+          <p class="subpage-lead">We are preparing the iOS release. Leave your email below and we will send one note the moment FORAY is ready for iPhone.</p>
+
+          <form class="ios-form" id="ios-signup" novalidate>
+            <label class="sr-only" for="ios-email">Email address</label>
+            <div class="ios-form-row">
+              <input id="ios-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+              <button class="btn btn-cobalt" type="submit">Notify Me →</button>
+            </div>
+            <p class="form-note" id="ios-form-note" role="status" aria-live="polite"></p>
+          </form>
+
+          <a class="back-link" href="index.html">← Back to FORAY</a>
+        </div>
+
+        <aside class="subpage-panel">
+          <h2>What happens next</h2>
+          <ol class="install-list">
+            <li><span>01</span><div>Your email is stored strictly for the FORAY iOS launch notification.</div></li>
+            <li><span>02</span><div>We do not send marketing newsletters or share your address with third parties.</div></li>
+            <li><span>03</span><div>If you also use an Android device, you can check the Android release page anytime.</div></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>© <span id="year"></span> FORAY. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="index.html">Home</a>
+          <a href="download.html">Android Download</a>
+          <a href="about.html">About</a>
+          <a href="mailto:hello@foray.app">hello@foray.app</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

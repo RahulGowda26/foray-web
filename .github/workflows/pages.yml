@@ -22,8 +22,9 @@ jobs:
       - name: Prepare site files
         run: |
           mkdir -p _site/assets
-          cp index.html download.html styles.css script.js site-config.js _site/
+          cp *.html styles.css script.js site-config.js _site/
           cp -R assets/. _site/assets/
+          find _site -name .DS_Store -delete
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
