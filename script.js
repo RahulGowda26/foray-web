@@ -24,6 +24,13 @@ if (introVeil) {
 }
 
 // 2. Smooth page transitions for internal HTML navigation
+// Safari and other browsers can restore the previous document from the
+// back-forward cache with its leaving state still applied. Always reset it.
+window.addEventListener('pageshow', () => {
+  document.body.classList.remove('is-leaving');
+  document.body.style.opacity = '';
+});
+
 if (!prefersReducedMotion) {
   document.querySelectorAll('a[href]').forEach((link) => {
     const href = link.getAttribute('href');
