@@ -29,11 +29,12 @@ iosForm?.addEventListener('submit',async event=>{
   try{
     const config=window.FORAY_CONFIG;
     if(!config?.supabaseUrl||!config?.supabaseAnonKey)throw new Error('Email updates are temporarily unavailable. Please try again soon.');
-    const response=await fetch(`${config.supabaseUrl}/rest/v1/ios_launch_signups?on_conflict=email`,{
+    const response=await fetch(`${config.supabaseUrl}/rest/v1/ios_launch_signups`,{
       method:'POST',
-      headers:{'Content-Type':'application/json',apikey:config.supabaseAnonKey,Authorization:`Bearer ${config.supabaseAnonKey}`,Prefer:'resolution=ignore-duplicates,return=minimal'},
+      headers:{'Content-Type':'application/json',apikey:config.supabaseAnonKey,Authorization:`Bearer ${config.supabaseAnonKey}`,Prefer:'return=minimal'},
       body:JSON.stringify({email})
     });
+    if(response.status===409){iosNote.textContent='You’re already on the list. We’ll email you when FORAY launches on iOS.';iosForm.reset();return}
     if(!response.ok)throw new Error(response.status===404||response.status===401||response.status===403?'The iOS update list is being set up. Please try again soon.':'Could not save your email. Please try again.');
     iosNote.textContent='You’re on the list. We’ll email you when FORAY launches on iOS.';
     iosForm.reset();
