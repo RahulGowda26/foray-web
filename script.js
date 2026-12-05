@@ -29,9 +29,11 @@ iosForm?.addEventListener('submit',async event=>{
   try{
     const config=window.FORAY_CONFIG;
     if(!config?.supabaseUrl||!config?.supabaseAnonKey)throw new Error('Email updates are temporarily unavailable. Please try again soon.');
+    const headers={'Content-Type':'application/json',apikey:config.supabaseAnonKey,Prefer:'return=minimal'};
+    if(!config.supabaseAnonKey.startsWith('sb_publishable_'))headers.Authorization=`Bearer ${config.supabaseAnonKey}`;
     const response=await fetch(`${config.supabaseUrl}/rest/v1/ios_launch_signups`,{
       method:'POST',
-      headers:{'Content-Type':'application/json',apikey:config.supabaseAnonKey,Authorization:`Bearer ${config.supabaseAnonKey}`,Prefer:'return=minimal'},
+      headers,
       body:JSON.stringify({email})
     });
     if(response.status===409){iosNote.textContent='You’re already on the list. We’ll email you when FORAY launches on iOS.';iosForm.reset();return}
